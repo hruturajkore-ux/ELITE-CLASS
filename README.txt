@@ -3,6 +3,7 @@ ELITE CLASS - make the check-in code work on different phones
 Teacher and students use different phones, so the app needs one shared place to keep the live check-in.
 Use a free Firebase Realtime Database:
 
+
 1. Go to console.firebase.google.com and sign in with a Google account.
 2. Add project (any name). You can turn off Google Analytics.
 3. Left menu: Build > Realtime Database > Create Database. Choose a location, then Start in TEST MODE.
