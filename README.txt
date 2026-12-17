@@ -11,3 +11,4 @@ Use a free Firebase Realtime Database:
 6. Upload the whole folder to your host again (Netlify, GitHub Pages, Tiiny Host).
 
 Test mode lets anyone with the URL read and write the database for 30 days. It only holds the live check-in, but do not share the database URL outside your class.
+
